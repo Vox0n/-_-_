@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>John Doe | Portfolio</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f1f5f9; color: #1e293b; margin: 0; padding: 0; }
+        .hero { background: linear-gradient(135deg, #3b82f6, #1d4ed8); color: white; padding: 50px 20px; text-align: center; }
+        .hero h1 { margin: 0; font-size: 2.8em; }
+        .status { background: #1e3a8a; display: inline-block; padding: 6px 16px; border-radius: 30px; font-size: 0.85em; margin-bottom: 15px; letter-spacing: 1px; }
+        .container { max-width: 800px; margin: -30px auto 40px auto; background: white; padding: 40px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+        .skills-list { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; justify-content: center; margin: 20px 0; }
+        .skills-list li { background: #eff6ff; color: #2563eb; padding: 8px 16px; border-radius: 8px; font-weight: 500; font-size: 0.95em; }
+        .project-block { border-left: 4px solid #3b82f6; padding-left: 20px; margin: 30px 0; text-align: left; }
+        .project-block h4 { margin: 0 0 5px 0; color: #1e3a8a; font-size: 1.2em; }
+        footer { text-align: center; color: #94a3b8; margin-top: 40px; font-size: 0.85em; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="status">КОНТЕЙНЕР NGINX №2 • ПОРТ 8082</div>
+        <h1>Портфолио Инженера</h1>
+    </div>
+    <div class="container">
+        <h2>Привет, я веб-разработчик</h2>
+        <p>Специализируюсь на создании отказоустойчивых веб-приложений и микросервисной архитектуры. Данная страница транслируется из изолированного Docker-тома <b>site2</b>.</p>
+        
+        <h3>Мой стек технологий:</h3>
+        <ul class="skills-list">
+            <li>Docker & Containers</li>
+            <li>Nginx Web Server</li>
+            <li>Linux Server Admin</li>
+            <li>HTML5 / CSS3 / JS</li>
+        </ul>
+
+        <h3>Последний проект:</h3>
+        <div class="project-block">
+            <h4>Развертывание статических сайтов через Bind Mounts</h4>
+            <p>Успешно реализован проект по изоляции нескольких веб-ресурсов на одной хост-машине с разграничением портов доступа.</p>
+        </div>
+
+        <footer>© 2026 Личная страница. Тестирование Docker Volumes завершено успешно.</footer>
+    </div>
+</body>
+</html>
